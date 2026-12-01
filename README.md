@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/js2005happy/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/js2005happy/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A checkers engine in 4 KB of Python: bitboards, alpha-beta with a transposition table, killer-move ordering, capture-only quiescence, and a fixed 20,000-node-per-move budget (no clock reads, so trials replay identically). Practice trial-0: 1 win, 19 draws, 4 losses, about 1060 Elo, 265 s of the 360 s thinking clock.
+A checkers engine in 4 KB of Python: bitboards, alpha-beta with a transposition table, killer-move ordering (including captures), capture-only quiescence, and a fixed 20,000-node-per-move budget (no clock reads, so trials replay identically). Practice trial-0: 5 wins, 14 draws, 5 losses, about 1105 Elo, 246 s of the 360 s thinking clock.
 
 ## Run it
 
